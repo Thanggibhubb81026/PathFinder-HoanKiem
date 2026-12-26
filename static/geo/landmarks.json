@@ -1,0 +1,13 @@
+[
+  {"name":"Nhà thờ Lớn","lat":21.02866,"lon":105.84885,"icon":"church","alias":"Nha tho lon Ha Noi Saint Joseph Cathedral","source":"W28912942"},
+  {"name":"Nhà hát Lớn","lat":21.02419,"lon":105.85783,"icon":"drama","alias":"Nha hat lon Ha Noi Hanoi Opera House","source":"W37933050"},
+  {"name":"Chợ Đồng Xuân","lat":21.03810,"lon":105.84943,"icon":"store","alias":"Dong Xuan Market","source":"W1255852379"},
+  {"name":"Hồ Hoàn Kiếm","lat":21.02885,"lon":105.85232,"icon":"waves","alias":"Ho Guom Hoan Kiem Lake bo ho","access":[21.03172,105.85189]},
+  {"name":"Di tích Hỏa Lò","lat":21.02538,"lon":105.84643,"icon":"landmark","alias":"Nha tu Hoa Lo Prison","source":"W340128580"},
+  {"name":"Đền Ngọc Sơn","lat":21.03073,"lon":105.85238,"icon":"landmark","alias":"Cau The Huc Temple","source":"35927092"},
+  {"name":"Ga Hà Nội","lat":21.02432,"lon":105.84110,"icon":"train-front","alias":"Ga Hang Co Hanoi Railway Station","source":"W220305168"},
+  {"name":"Đền Bạch Mã","lat":21.03591,"lon":105.85099,"icon":"landmark","alias":"Bach Ma Temple","source":"W700840711"},
+  {"name":"Bảo tàng Lịch sử Quốc gia","lat":21.02424,"lon":105.85972,"icon":"landmark","alias":"Bao tang Lich su Viet Nam History Museum","source":"W37933256"},
+  {"name":"Tháp Rùa","lat":21.02787,"lon":105.85229,"icon":"castle","alias":"Turtle Tower","source":"W178995269","minZoom":17},
+  {"name":"Quảng trường Đông Kinh Nghĩa Thục","short":"Đông Kinh Nghĩa Thục","lat":21.03208,"lon":105.85159,"icon":"map-pin","alias":"Quang truong Dong Kinh Nghia Thuc","source":"N11680905925","minZoom":16.5}
+]

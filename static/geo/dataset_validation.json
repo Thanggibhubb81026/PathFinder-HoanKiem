@@ -1,0 +1,20 @@
+{
+  "dataset": "OSM Hoan Kiem historical administrative boundary",
+  "boundary_end_date": "2025-06-30",
+  "source_graph_nodes": 3892,
+  "source_graph_edges": 6406,
+  "usable_graph_nodes": 2510,
+  "usable_graph_directed_edges": 4151,
+  "candidate_count": 600,
+  "source_candidate_nodes_excluded_after_SCC": [
+    "12265713663",
+    "14233025024",
+    "98043908"
+  ],
+  "replacement_candidate_nodes_added": [
+    "14188777189",
+    "14233025028",
+    "8178544873"
+  ],
+  "explanation": "Original 600 candidates include 3 nodes outside largest strongly connected component. App uses 597 original candidates and 3 replacement nodes within the SCC, guaranteeing all 600 candidates mutually reachable."
+}
