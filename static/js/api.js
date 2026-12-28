@@ -8,10 +8,27 @@ async function query(url, data, signal) {
         signal,
       }
     : { signal };
-  const r = await fetch(url, options);
-  if (!r.headers.get('content-type')?.includes('json'))
-    throw new Error('Không đọc được dữ liệu máy chủ.');
-  const json = await r.json();
-  if (!r.ok) throw new Error(json.error || 'Không thực hiện được yêu cầu.');
+  let response;
+  try {
+    response = await fetch(url, options);
+  } catch (err) {
+    if (err.name === 'AbortError') throw err;
+    throw new Error('Không kết nối được tới ' + url + '. Kiểm tra cửa sổ chạy Flask.');
+  }
+
+  // Một số máy trả tệp GeoJSON hợp lệ với kiểu application/octet-stream.
+  // Đọc nội dung thực tế thay vì loại tệp chỉ dựa vào Content-Type.
+  let json;
+  try {
+    json = await response.json();
+  } catch (err) {
+    if (err.name === 'AbortError') throw err;
+    const type = response.headers.get('content-type') || 'chưa rõ kiểu dữ liệu';
+    throw new Error(url + ' (HTTP ' + response.status + ', ' + type + ') không trả về JSON hợp lệ.');
+  }
+  if (!response.ok) {
+    const message = json?.error || 'Không thực hiện được yêu cầu.';
+    throw new Error(url + ' (HTTP ' + response.status + ') — ' + message);
+  }
   return json;
 }
